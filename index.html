@@ -683,11 +683,11 @@
     function appButtons(app) {
         const links = app.links || {};
         const ready = app.status === 'disponible' || app.status === 'beta';
-        const waText = encodeURIComponent(`Hola! Quiero descargar el juego ${app.name} para Android 🎮`);
+        const waText = encodeURIComponent(`Hola! Quiero consultar por ${app.name} 🎮`);
         let buttons = ready ? `
           <a href="https://wa.me/${WA}?text=${waText}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-wasap text-white font-extrabold rounded-full pl-3 pr-4 py-2.5 hover:brightness-95">
-            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4zm-3.2 4c-.2 0-.5 0-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.8 2.2.9 2.6.7 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5.3-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg>Descargar por WhatsApp</a>` : '';
-        buttons += ['android', 'web', 'ios'].filter(k => links[k]).map(k => `
+            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4zm-3.2 4c-.2 0-.5 0-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.8 2.2.9 2.6.7 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5.3-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg>Consultar por WhatsApp</a>` : '';
+        buttons += ['android', 'ios'].filter(k => links[k]).map(k => `
           <a href="${esc(links[k])}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-yolk text-ink font-extrabold rounded-full pl-3 pr-4 py-2.5 hover:bg-yolk-600">
             <svg viewBox="0 0 24 24" class="w-5 h-5" aria-hidden="true">${STORE[k].icon}</svg>${STORE[k].label}</a>`).join('');
         if (ready && !links.ios) buttons += `<span class="inline-flex items-center gap-2 text-white/70 font-bold px-2 py-2.5">

@@ -28,7 +28,7 @@ y dónde enviar los digitales (este WhatsApp o un correo).
   Las imágenes que subas se reducen y convierten a WebP automáticamente.
 - **Apps y juegos**: agrega cada app con estado *Próximamente*, *En prueba* o *Disponible*,
   y los enlaces a Google Play, App Store o web. Los 5 juegos vienen como *Disponible*: muestran
-  "Descargar por WhatsApp" y, mientras no haya enlace de App Store, "iPhone: en desarrollo".
+  "Consultar por WhatsApp" y, mientras no haya enlace de App Store, "iPhone: en desarrollo".
 - **Aplicaciones empresariales** (`empresas.html`): en "Apps, juegos y empresas" elige *Sección: Aplicaciones
   empresariales*. Completa funciones (una por línea), áreas a las que apunta y, si tienes, un enlace web de demo.
   Mientras no haya ninguna, la página muestra 3 soluciones de ejemplo.
